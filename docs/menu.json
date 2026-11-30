@@ -1,21 +1,26 @@
 {
-  "data": "2026-11-29",
-  "giorno": "domenica 29 novembre",
-  "aggiornato": "07:11",
+  "data": "2026-11-30",
+  "giorno": "lunedì 30 novembre",
+  "aggiornato": "09:11",
   "errore": null,
   "pranzo": {
     "Primi": [
       {
-        "nome": "Passato di verdure stagionali",
-        "allergeni": [
-          9
-        ]
-      },
-      {
-        "nome": "Pennette all’arrabbiata R",
+        "nome": "Spaghetti aglio, olio e peperoncino",
         "allergeni": [
           1,
           6,
+          10,
+          13
+        ]
+      },
+      {
+        "nome": "Sedani in salsa rosa 🌱",
+        "allergeni": [
+          1,
+          3,
+          6,
+          7,
           10,
           13
         ]
@@ -27,30 +32,24 @@
     ],
     "Secondi": [
       {
-        "nome": "Salsicce",
-        "allergeni": [
-          12
-        ]
+        "nome": "Lombo di maiale ai ferri",
+        "allergeni": []
       },
       {
-        "nome": "Torta Pasqualina 🌱",
+        "nome": "Farinata",
         "allergeni": [
           1,
-          3,
           6,
-          7,
-          9,
-          10
+          8,
+          11,
+          13
         ]
       }
     ],
     "Contorni": [
       {
-        "nome": "Piselli alla francese",
-        "allergeni": [
-          7,
-          9
-        ]
+        "nome": "Patate olio e prezzemolo",
+        "allergeni": []
       },
       {
         "nome": "Insalata verde/mix",
@@ -61,17 +60,26 @@
   "cena": {
     "Primi": [
       {
-        "nome": "Passato di verdure",
+        "nome": "Pasta all’amatriciana",
         "allergeni": [
-          9
+          1,
+          3,
+          6,
+          7,
+          10,
+          12,
+          13
         ]
       },
       {
-        "nome": "Risotto alla milanese R",
+        "nome": "Maccheroni burro e parmigiano 🌱",
         "allergeni": [
+          1,
           3,
+          6,
           7,
-          9
+          10,
+          13
         ]
       },
       {
@@ -86,24 +94,31 @@
     ],
     "Secondi": [
       {
-        "nome": "Braciola di maiale ai ferri",
-        "allergeni": []
+        "nome": "Sovracosce di pollo",
+        "allergeni": [
+          12
+        ]
       },
       {
-        "nome": "Frittata classica 🌱",
+        "nome": "Cecina",
         "allergeni": [
-          3,
-          7
+          1,
+          6,
+          8,
+          10,
+          11,
+          13
         ]
       }
     ],
     "Contorni": [
       {
-        "nome": "Ceci croccanti speziati al forno",
+        "nome": "Broccoli e fagioli",
         "allergeni": [
           1,
           6,
           8,
+          9,
           10,
           11,
           13
