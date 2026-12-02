@@ -1,15 +1,27 @@
 {
-  "data": "2026-12-01",
-  "giorno": "martedì 1 dicembre",
-  "aggiornato": "08:34",
+  "data": "2026-12-02",
+  "giorno": "mercoledì 2 dicembre",
+  "aggiornato": "08:35",
   "errore": null,
   "pranzo": {
     "Primi": [
       {
-        "nome": "Pasta alla puttanesca",
+        "nome": "Bucatini all’amatriciana",
         "allergeni": [
           1,
-          4,
+          3,
+          6,
+          7,
+          10,
+          12,
+          13
+        ]
+      },
+      {
+        "nome": "Pasta ai quattro formaggi",
+        "allergeni": [
+          1,
+          3,
           6,
           7,
           10,
@@ -17,10 +29,58 @@
         ]
       },
       {
-        "nome": "Risotto all’inglese 🌱",
+        "nome": "Riso in bianco o al pomodoro",
+        "allergeni": []
+      }
+    ],
+    "Secondi": [
+      {
+        "nome": "Arrosto di maiale con verdure",
         "allergeni": [
-          3,
-          7
+          9,
+          12
+        ]
+      },
+      {
+        "nome": "Burger vegano",
+        "allergeni": [
+          1,
+          6,
+          10
+        ]
+      }
+    ],
+    "Contorni": [
+      {
+        "nome": "Bietole all’agro",
+        "allergeni": []
+      },
+      {
+        "nome": "Insalata verde/mix",
+        "allergeni": []
+      }
+    ]
+  },
+  "cena": {
+    "Primi": [
+      {
+        "nome": "Pasta funghi e piselli",
+        "allergeni": [
+          1,
+          6,
+          9,
+          10,
+          12,
+          13
+        ]
+      },
+      {
+        "nome": "Spaghetti all’assassina",
+        "allergeni": [
+          1,
+          6,
+          10,
+          13
         ]
       },
       {
@@ -35,79 +95,17 @@
     ],
     "Secondi": [
       {
-        "nome": "Filetto di merluzzo alla livornese",
+        "nome": "Uova con pancetta",
         "allergeni": [
-          2,
-          4,
-          12,
-          14
+          3,
+          7
         ]
       },
       {
-        "nome": "Sformato di zucca e patate 🌱",
+        "nome": "Medaglioni di zucca al forno 🌱",
         "allergeni": [
           1,
           3,
-          6,
-          7,
-          9,
-          10
-        ]
-      }
-    ],
-    "Contorni": [
-      {
-        "nome": "Cicoria ripassata",
-        "allergeni": []
-      },
-      {
-        "nome": "Insalata verde/mix",
-        "allergeni": []
-      }
-    ]
-  },
-  "cena": {
-    "Primi": [
-      {
-        "nome": "Pasta al sugo di canocchie",
-        "allergeni": [
-          1,
-          2,
-          4,
-          6,
-          10,
-          12,
-          13,
-          14
-        ]
-      },
-      {
-        "nome": "Pasta e fagioli 🌱",
-        "allergeni": [
-          1,
-          6,
-          8,
-          9,
-          10,
-          11,
-          13
-        ]
-      },
-      {
-        "nome": "Riso in bianco o al pomodoro",
-        "allergeni": []
-      }
-    ],
-    "Secondi": [
-      {
-        "nome": "Merlano al limone",
-        "allergeni": [
-          4
-        ]
-      },
-      {
-        "nome": "Arrosto di maiale al latte",
-        "allergeni": [
           7,
           9
         ]
@@ -115,10 +113,14 @@
     ],
     "Contorni": [
       {
-        "nome": "Purea di patate",
+        "nome": "Ceci croccanti speziati al forno",
         "allergeni": [
-          7,
-          12
+          1,
+          6,
+          8,
+          10,
+          11,
+          13
         ]
       },
       {
