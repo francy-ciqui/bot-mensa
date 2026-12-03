@@ -1,24 +1,12 @@
 {
-  "data": "2026-12-02",
-  "giorno": "mercoledì 2 dicembre",
-  "aggiornato": "08:35",
+  "data": "2026-12-03",
+  "giorno": "giovedì 3 dicembre",
+  "aggiornato": "08:39",
   "errore": null,
   "pranzo": {
     "Primi": [
       {
-        "nome": "Bucatini all’amatriciana",
-        "allergeni": [
-          1,
-          3,
-          6,
-          7,
-          10,
-          12,
-          13
-        ]
-      },
-      {
-        "nome": "Pasta ai quattro formaggi",
+        "nome": "Pasta e patate alla napoletana R",
         "allergeni": [
           1,
           3,
@@ -29,57 +17,13 @@
         ]
       },
       {
-        "nome": "Riso in bianco o al pomodoro",
-        "allergeni": []
-      }
-    ],
-    "Secondi": [
-      {
-        "nome": "Arrosto di maiale con verdure",
-        "allergeni": [
-          9,
-          12
-        ]
-      },
-      {
-        "nome": "Burger vegano",
+        "nome": "Spaghetti ubriachi 🌱",
         "allergeni": [
           1,
           6,
-          10
-        ]
-      }
-    ],
-    "Contorni": [
-      {
-        "nome": "Bietole all’agro",
-        "allergeni": []
-      },
-      {
-        "nome": "Insalata verde/mix",
-        "allergeni": []
-      }
-    ]
-  },
-  "cena": {
-    "Primi": [
-      {
-        "nome": "Pasta funghi e piselli",
-        "allergeni": [
-          1,
-          6,
-          9,
+          7,
           10,
           12,
-          13
-        ]
-      },
-      {
-        "nome": "Spaghetti all’assassina",
-        "allergeni": [
-          1,
-          6,
-          10,
           13
         ]
       },
@@ -95,25 +39,17 @@
     ],
     "Secondi": [
       {
-        "nome": "Uova con pancetta",
-        "allergeni": [
-          3,
-          7
-        ]
+        "nome": "Pollo alla cacciatora",
+        "allergeni": []
       },
       {
-        "nome": "Medaglioni di zucca al forno 🌱",
-        "allergeni": [
-          1,
-          3,
-          7,
-          9
-        ]
+        "nome": "Maialino in porchetta",
+        "allergeni": []
       }
     ],
     "Contorni": [
       {
-        "nome": "Ceci croccanti speziati al forno",
+        "nome": "Lenticchie al pomodoro",
         "allergeni": [
           1,
           6,
@@ -124,7 +60,65 @@
         ]
       },
       {
-        "nome": "Insalata verde/mix",
+        "nome": "Insalata di finocchi e olive",
+        "allergeni": []
+      }
+    ]
+  },
+  "cena": {
+    "Primi": [
+      {
+        "nome": "Pasta al forno",
+        "allergeni": [
+          1,
+          3,
+          6,
+          7,
+          9,
+          10,
+          13
+        ]
+      },
+      {
+        "nome": "Risotto alla zucca 🌱",
+        "allergeni": [
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "nome": "Riso in bianco o al pomodoro",
+        "allergeni": []
+      }
+    ],
+    "Secondi": [
+      {
+        "nome": "Burger vegetale 🌱",
+        "allergeni": [
+          1,
+          6,
+          8,
+          9,
+          10,
+          11,
+          13
+        ]
+      },
+      {
+        "nome": "Mozzarella alla pizzaiola 🌱",
+        "allergeni": [
+          7
+        ]
+      }
+    ],
+    "Contorni": [
+      {
+        "nome": "Patate al forno con rosmarino",
+        "allergeni": []
+      },
+      {
+        "nome": "Insalata di finocchi e olive",
         "allergeni": []
       }
     ]
